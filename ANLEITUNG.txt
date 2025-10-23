@@ -1,0 +1,13 @@
+# Anleitung zum Hochladen deiner Speisekarte auf GitHub
+
+1. Gehe auf [https://github.com/new](https://github.com/new)
+2. Gib als **Repository Name** ein: `SPEISEKARTE`
+3. Wähle **Public** (öffentlich)
+4. Klicke auf **Create repository**
+5. Auf der nächsten Seite: Ziehe diese beiden Dateien (`SPEISEKARTE.pdf` und `README.md`) in das Browserfenster.
+6. Klicke auf **Commit changes**.
+7. Fertig ✅
+
+Danach lautet dein dauerhafter PDF-Link (zum QR-Code):
+
+https://raw.githubusercontent.com/BUR-RI-TOS/SPEISEKARTE/main/SPEISEKARTE.pdf
